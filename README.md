@@ -1,4 +1,10 @@
 <pre>
+v3.0. versija
+
+  v3.0:
+  Įkelti programos įdiegimo failai setup.nsi ir setup.exe. Norint instaliuoti programą reikia atsisiųsti ir paleisti failą setup.nsi per NSIS programą. Tada compile NSI scripts. Tuomet load scripts. Pasirenkame ką loadiname ir loadiname. Sukurs tada .exe failą man. Tuomet mygsime "Confirm installation" ir tada bus galima leisti programą.
+
+  
 v1.5 versija:
   Sukurta bazinė abstrakti klasė Zmogus (Zmogus.h, Zmogus.cpp), kurioje saugomas vardas vardas_ ir pavardė pavarde_. Iš jos išvestine
   klase padaryta Studentas klasė (class Studentas : public Zmogus). Zmogus yra abstrakti, nes spausdinti(), writeStudent() ir readStudent()
