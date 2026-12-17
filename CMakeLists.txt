@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.10)
 project(Dirbu)
 include_directories(Include)
+set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -static")
 file(GLOB SOURCES "sc/*.cpp")
 add_executable(Dirbu ${SOURCES})
