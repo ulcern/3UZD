@@ -310,5 +310,6 @@ int main()
         Programa<vector <Studentas>>("vector");
     else
         Programa<list <Studentas>>("list");
+    system("pause");
     return 0;
 }
